@@ -2,7 +2,7 @@ Following a simple script that can be used to schedule automatic backup to DropB
 
 **The script:**
 ```bash
-#/bin/bash
+#!/bin/bash
 
 TMP_DIR="/tmp/"
 DATE=$(date +"%d-%m-%Y_%H%M")
