@@ -1,5 +1,3 @@
-### Setup on Android:
-
 1. Prerequisites: Android device must be rooted, busybox is required
 1. Download curl Android binary from here: http://curl.haxx.se/download.html
 1. As root, put curl binary into /system/bin/ and ca-bundle.crt into /system/usr/ and execute `chmod 0755 /system/bin/curl`
