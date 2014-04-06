@@ -14,7 +14,7 @@ Backup script examples using Dropbox-Uploader:
 1. Make changes to dropbox_uploader.sh
  1. Home directory defaults to `/data` in Android, which is non-writable by non-root users, so change `CONFIG_FILE` variable to `/mnt/sdcard/dropbox_uploader/.dropbox_uploader`
  1. Configure `TMP_DIR`, e.g. `/mnt/sdcard/dropbox_uploader/tmp`
- 1. curl won't fine ca cert bundle by itself, so point it to the right place via 
+ 1. curl won't find ca cert bundle by itself, so point it to the right place via 
 `CURL_ACCEPT_CERTIFICATES="--cacert /system/usr/ca-bundle.crt"`
  1. Busybox stat command does not support output formating. As a workaround, file_size function must be changed into
 ```
