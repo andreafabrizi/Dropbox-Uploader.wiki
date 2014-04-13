@@ -13,7 +13,7 @@ DROPBOX_UPLOADER=/path/to/dropbox_uploader.sh
 tar cf "$BKP_FILE" $BKP_DIRS
 gzip "$BKP_FILE"
 
-$DROPBOX_UPLOADER -f /root/.dropbox_uploader upload "$BKP_FILE.gz"
+$DROPBOX_UPLOADER -f /root/.dropbox_uploader upload "$BKP_FILE.gz" /
 
 rm -fr "$BKP_FILE.gz"
 ```
