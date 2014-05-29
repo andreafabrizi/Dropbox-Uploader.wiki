@@ -24,6 +24,8 @@ def main(backup, salt):
   subprocess.call(cmd, stdout=log)
   
   upload_cmd.append(zip_name)
+  #target path
+  upload_cmd.append('/')
   subprocess.call(upload_cmd, stdout=log)
   log.close()
 
